@@ -20,7 +20,7 @@ describe('bookApiService & metadataCache', () => {
   it('nettoie un ISBN-13 en ne conservant uniquement que les chiffres', () => {
     expect(sanitizeIsbn('978-2-266-23285-2')).toBe('9782266232852');
     expect(sanitizeIsbn(' 978 2266 232852 ')).toBe('9782266232852');
-    expect(getLocalCoverUrl('978-2-266-23285-2')).toBe('/covers/9782266232852.jpg');
+    expect(getLocalCoverUrl('978-2-266-23285-2')).toBe(`${import.meta.env.BASE_URL}covers/9782266232852.jpg`);    
     expect(getOpenLibraryCoverUrl('978-2-266-23285-2')).toBe(
       'https://covers.openlibrary.org/b/isbn/9782266232852-L.jpg?default=false'
     );
