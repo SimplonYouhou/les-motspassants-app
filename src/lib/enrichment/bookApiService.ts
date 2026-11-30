@@ -17,7 +17,7 @@ export function sanitizeIsbn(rawIsbn: string): string {
 
 export function getLocalCoverUrl(isbn13: string): string {
   const cleanIsbn = sanitizeIsbn(isbn13);
-  return `/covers/${cleanIsbn}.jpg`;
+  return `${import.meta.env.BASE_URL}covers/${cleanIsbn}.jpg`;
 }
 
 export function getOpenLibraryCoverUrl(isbn13: string): string {
