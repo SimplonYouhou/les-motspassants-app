@@ -16,11 +16,19 @@ export function Header({ activeView, onSelectView, totalBooks }: HeaderProps) {
           onClick={() => onSelectView('matchmaking')}
           className="group flex items-center gap-3 text-left focus-visible:rounded-lg"
         >
+          <a
+  href="https://simplonyouhou.github.io/les-mots-passants-officiel/index.html"
+  target="_blank"
+  rel="noopener noreferrer"
+  aria-label="Retour au site officiel Les Mots Passants"
+  className="inline-flex items-center"
+>
           <img
             src={`${import.meta.env.BASE_URL}logo-lmp-bleu-petrole.svg`}
             alt="Logo Les MotsPassants"
             className="h-11 w-auto shrink-0 transition-transform duration-200 group-hover:scale-[1.03]"
           />
+            </a>
           <div>
             <p className="font-serif text-lg font-semibold tracking-tight text-midnight sm:text-xl">
               Les MotsPassants
