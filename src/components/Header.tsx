@@ -21,22 +21,22 @@ export function Header({ activeView, onSelectView, totalBooks }: HeaderProps) {
   target="_blank"
   rel="noopener noreferrer"
   aria-label="Retour au site officiel Les Mots Passants"
-  className="inline-flex items-center"
+  className="group inline-flex items-center gap-3 text-left"
 >
-          <img
-            src={`${import.meta.env.BASE_URL}logo-lmp-bleu-petrole.svg`}
-            alt="Logo Les MotsPassants"
-            className="h-11 w-auto shrink-0 transition-transform duration-200 group-hover:scale-[1.03]"
-          />
-            </a>
-          <div>
-            <p className="font-serif text-lg font-semibold tracking-tight text-midnight sm:text-xl">
-              Les MotsPassants
-            </p>
-            <p className="text-xs font-medium uppercase tracking-[0.14em] text-terracotta">
-              Matchmaking Librairie
-            </p>
-          </div>
+  <img
+    src={`${import.meta.env.BASE_URL}logo-lmp-bleu-petrole.svg`}
+    alt="Logo Les MotsPassants"
+    className="h-11 w-auto shrink-0 transition-transform duration-200 group-hover:scale-[1.03]"
+  />
+  <div>
+    <p className="font-serif text-lg font-semibold tracking-tight text-midnight sm:text-xl">
+      Les MotsPassants
+    </p>
+    <p className="text-xs font-medium uppercase tracking-[0.14em] text-terracotta">
+      Matchmaking Librairie
+    </p>
+  </div>
+</a>
         </button>
 
         <nav
